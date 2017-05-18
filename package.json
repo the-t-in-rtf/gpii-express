@@ -11,10 +11,10 @@
   "license": "BSD-3-Clause",
   "repository": "https://github.com/GPII/gpii-express",
   "dependencies": {
-    "body-parser": "1.17.1",
+    "body-parser": "1.17.2",
     "cookie-parser": "1.4.3",
-    "express": "4.15.2",
-    "express-session": "1.15.2",
+    "express": "4.15.3",
+    "express-session": "1.15.3",
     "infusion": "3.0.0-dev.20170322T234120Z.278de35"
   },
   "devDependencies": {
