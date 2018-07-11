@@ -3,7 +3,7 @@ pipeline {
         label "docker"
     }
 
-    env {
+    environment {
         TEMP_ID = '${JOB_NAME}-${GIT_COMMIT}'
     }
 
