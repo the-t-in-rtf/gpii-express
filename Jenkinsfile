@@ -16,7 +16,7 @@ pipeline {
 
         stage("Test") {
             steps {
-                sh "docker run --rm -ti ${env.TEMP_ID} npm test"
+                sh "docker run --rm -t ${env.TEMP_ID} npm test"
             }
         }
     }
