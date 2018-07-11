@@ -3,23 +3,27 @@ pipeline {
         label "docker"
     }
 
+    env {
+        TEMP_ID = '${JOB_NAME}-${GIT_COMMIT}'
+    }
+
     stages {
         stage('Build') {
             steps {
-                sh 'docker build -t ${BUILD_TAG} .'
+                sh 'docker build -t ${TEMP_ID} .'
             }
         }
 
         stage('Test') {
             steps {
-                sh 'docker run --rm -ti ${BUILD_TAG} npm test'
+                sh 'docker run --rm -ti ${TEMP_ID} npm test'
             }
         }
     }
 
     post {
         always {
-            sh 'docker image rm ${BUILD_TAG}'
+            sh 'docker image rm ${TEMP_ID}'
         }
     }
 }
