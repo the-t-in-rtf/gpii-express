@@ -4,7 +4,7 @@ pipeline {
     }
 
     environment {
-        TEMP_ID = "${env.JOB_NAME}-${env.GIT_COMMIT}"
+        TEMP_ID = "gpii-express-${env.GIT_COMMIT}"
     }
 
     stages {
