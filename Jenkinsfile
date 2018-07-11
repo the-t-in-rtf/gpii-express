@@ -2,9 +2,9 @@ pipeline {
     agent { dockerfile true }
 
     stages {
-        stage('Build') {
+        stage('Test') {
             steps {
-                sh 'npm test'
+                sh 'cd /app && npm test'
             }
         }
     }
