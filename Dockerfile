@@ -4,7 +4,7 @@ FROM node:10-alpine
 USER node
 
 # Install npm dependencies
-COPY --chown=node package.json /app/package.json
+COPY --chown=node package.json package-lock.json /app/
 WORKDIR /app
 RUN npm install
 
